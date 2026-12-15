@@ -1,0 +1,8 @@
+{
+  "name": "Send Guide",
+  "description": "Long-press any message, tap Send guide and pick Resign, Reregion, Decrypt, Encrypt, Account ID or Quick codes to forward that guide into the channel.",
+  "authors": [{ "name": "you" }],
+  "main": "index.js",
+  "hash": "b4367cac8385f7a8cbc53f606578ae85131618474a9f8a919f471c948014903c",
+  "vendetta": { "icon": "ic_forward" }
+}
